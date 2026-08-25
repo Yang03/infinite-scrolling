@@ -1,3 +1,5 @@
+
+
 # react-infinite-scroll
 
 > A infinite scroll element implementation in React using css animation
@@ -14,7 +16,7 @@ Controls the scroll direction.
 
 > `number` | defaults to `10`
 
-Set the animation duration
+Set the animation duration in seconds
 
 ### mouserOver
 
